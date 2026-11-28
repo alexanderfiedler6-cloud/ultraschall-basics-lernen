@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Schema: rechter oberer Quadrant mit Leber, Niere und einem schwarzen Flüssigkeitssaum dazwischen">
+  <defs>
+    <clipPath id="fan"><path d="M200 8 L392 200 A270 270 0 0 1 8 200 Z"/></clipPath>
+    <filter id="speckle" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="#000"/>
+  <g clip-path="url(#fan)">
+    <rect width="400" height="300" fill="#2b2b2b"/>
+    <rect x="0" y="0" width="400" height="48" fill="#5a5a5a"/>
+    <path d="M0 48 L400 48 L400 120 C330 125 270 150 230 185 C190 215 120 235 0 240 Z" fill="#6b6b6b"/>
+    <path d="M400 120 C330 125 270 150 230 185 C190 215 120 235 0 240 L0 252 C125 248 196 228 238 196 C278 164 334 138 400 134 Z" fill="#000"/>
+    <path d="M0 252 C125 248 196 228 238 196 C278 164 334 138 400 134" fill="none" stroke="#d8d8d8" stroke-width="4"/>
+    <ellipse cx="300" cy="215" rx="95" ry="48" transform="rotate(-24 300 215)" fill="#4a4a4a"/>
+    <ellipse cx="302" cy="214" rx="55" ry="20" transform="rotate(-24 302 214)" fill="#9a9a9a"/>
+    <rect width="400" height="300" filter="url(#speckle)" opacity=".35"/>
+  </g>
+  <path d="M200 8 L392 200 A270 270 0 0 1 8 200 Z" fill="none" stroke="#444"/>
+  <text x="10" y="22" fill="#e0a84a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">SCHEMA</text>
+  <text x="300" y="22" fill="#bbb" font-family="system-ui,sans-serif" font-size="12">RUQ, längs</text>
+  <text x="34" y="150" fill="#ddd" font-family="system-ui,sans-serif" font-size="13">Leber</text>
+  <text x="300" y="262" fill="#ddd" font-family="system-ui,sans-serif" font-size="13">Niere</text>
+</svg>

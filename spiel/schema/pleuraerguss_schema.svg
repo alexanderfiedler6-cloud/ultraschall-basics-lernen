@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Schema: Flankenschnitt rechts mit Leber, Zwerchfell und einem schwarzen Erguss oberhalb des Zwerchfells, darin komprimierte Lunge">
+  <defs>
+    <clipPath id="fan2"><path d="M200 8 L392 200 A270 270 0 0 1 8 200 Z"/></clipPath>
+    <filter id="speckle2" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="9"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="#000"/>
+  <g clip-path="url(#fan2)">
+    <rect width="400" height="300" fill="#2b2b2b"/>
+    <rect x="0" y="0" width="400" height="44" fill="#5a5a5a"/>
+    <!-- Leber (rechts im Bild = kaudal) -->
+    <path d="M400 44 L400 300 L170 300 C175 230 200 170 250 120 C290 82 340 60 400 52 Z" fill="#6b6b6b"/>
+    <!-- Zwerchfell -->
+    <path d="M170 300 C175 230 200 170 250 120 C290 82 340 60 400 52" fill="none" stroke="#f0f0f0" stroke-width="6"/>
+    <!-- Erguss oberhalb (links im Bild = kranial) -->
+    <path d="M0 44 L400 44 L400 52 C340 60 290 82 250 120 C200 170 175 230 170 300 L0 300 Z" fill="#000"/>
+    <!-- komprimierte Lunge im Erguss -->
+    <path d="M0 150 C40 140 80 150 105 175 C80 195 40 205 0 205 Z" fill="#555"/>
+    <rect width="400" height="300" filter="url(#speckle2)" opacity=".3"/>
+  </g>
+  <path d="M200 8 L392 200 A270 270 0 0 1 8 200 Z" fill="none" stroke="#444"/>
+  <text x="10" y="22" fill="#e0a84a" font-family="system-ui,sans-serif" font-size="14" font-weight="700">SCHEMA</text>
+  <text x="262" y="22" fill="#bbb" font-family="system-ui,sans-serif" font-size="12">rechte Flanke, längs</text>
+  <text x="300" y="200" fill="#ddd" font-family="system-ui,sans-serif" font-size="13">Leber</text>
+  <text x="28" y="182" fill="#ddd" font-family="system-ui,sans-serif" font-size="12">Lunge</text>
+</svg>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultraschall Basics</title>
+<style>
+:root{--bg:#f6f4ef;--karte:#fff;--text:#1d2530;--muted:#5d6876;--line:#e3ded3;--akzent:#1f7a8c;--gelb:#e8a400}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151c;--karte:#18202a;--text:#e8eef5;--muted:#9aa8b6;--line:#26323f;--akzent:#4cc3d6;--gelb:#ffd43b}
+  :root:not([data-theme="light"]) .sig{filter:invert(1) brightness(1.6)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+h1{font:700 2rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0 0 .2rem}
+.unter{font:15px system-ui,sans-serif;color:var(--muted);margin:0 0 1.6rem}
+.brief{background:var(--karte);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.brief p{margin:0 0 .9rem}
+.gruss{margin-top:1.4rem}
+.sig{display:block;width:180px;height:auto;margin:.2rem 0 0 -6px}
+h2{font:700 1.15rem system-ui,sans-serif;margin:2rem 0 .7rem}
+.karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.karte{display:block;text-decoration:none;color:inherit;background:var(--karte);border:1px solid var(--line);border-radius:12px;padding:14px;font-family:system-ui,sans-serif}
+.karte:hover{border-color:var(--akzent)}
+.karte b{display:block;font-size:1.02rem;margin:.15rem 0}
+.karte span{font-size:.9rem;color:var(--muted)}
+.tag{font-size:.72rem!important;text-transform:uppercase;letter-spacing:.08em;color:var(--akzent)!important}
+.fuss{font:13px system-ui,sans-serif;color:var(--muted);margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Ultraschall Basics</h1>
+<p class="unter">FAST/eFAST · Abdomen · Thorax, für den Einstieg</p>
+
+<div class="brief">
+<p>Hallo ihr zwei,</p>
+<p>schön, dass ihr mit dem Ultraschall loslegt! Ich habe euch hier zusammengestellt, was ich mir für meinen eigenen Einstieg gewünscht hätte: kurze Erklärungsseiten zu jedem Organ, Bilder, auf denen ihr seht, wo der Schallkopf hinkommt, Normwerte mit Quelle und zwei Spiele zum Üben.</p>
+<p>Fangt am besten mit dem Handling an, dann FAST, Abdomen und Thorax. Zwischendurch könnt ihr euch bei Sono-Snake oder im Schockraum-Sono testen. Und das Wichtigste: Am Gerät lernt man es am schnellsten. Schallt euch also so oft es geht gegenseitig, jeder Schnitt macht euch sicherer.</p>
+<p>Wenn etwas unklar ist oder euch ein Fehler auffällt, sagt mir gern Bescheid.</p>
+<p>Viel Spaß und viel Erfolg!</p>
+<p class="gruss">Viele Grüße<br>Alexander Fiedler</p>
+</div>
+
+<h2>Loslegen</h2>
+<div class="karten">
+  <a class="karte" href="lernen/handling.html"><span class="tag">Start hier</span><b>Handling</b><span>Sonde halten, Markierung, Gerät einstellen.</span></a>
+  <a class="karte" href="lernen/index.html"><span class="tag">Lernen</span><b>Alle Erklärungsseiten</b><span>FAST, Leber, Galle, Nieren, Milz, Pankreas, Aorta, Blase, Darm, Lunge.</span></a>
+  <a class="karte" href="spiel/sono_snake.html"><span class="tag">Arcade</span><b>Sono-Snake</b><span>Snake mit Schallkopf: Friss die richtige Antwort.</span></a>
+  <a class="karte" href="spiel/schockraum_sono.html"><span class="tag">Fälle</span><b>Schockraum-Sono</b><span>Sechs Fälle mit echten Bildern, Punkten und Abzeichen.</span></a>
+</div>
+
+<p class="fuss">Lernmaterial für die Lehre. Kein Ersatz für einen zertifizierten Kurs (z. B. DEGUM) und keine klinische Entscheidungshilfe. Bilder: Wikimedia Commons mit freien Lizenzen, Nachweise auf den Seiten und in bilder/LIZENZEN.md.</p>
+</main>
+</body>
+</html>

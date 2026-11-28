@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schockraum-Sono</title>
+<link rel="stylesheet" href="spiele.css">
+<style>
+  html{background:#f4f1ea}
+  @media (prefers-color-scheme:dark){html{background:#121820}}
+  body{min-height:100vh}
+  .sb-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+  .sb-card h1{margin:0 0 6px;font-size:24px}.sb-card h2{margin:4px 0 8px;font-size:20px}
+  .sb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+  .sb-fall{display:flex;flex-direction:column;gap:4px;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:96px}
+  .sb-fall:hover{border-color:var(--acc)}
+  .sb-ort{font:700 11px/1 var(--mono);letter-spacing:.08em;color:var(--warn);text-transform:uppercase}
+  .sb-team{display:flex;flex-direction:column;gap:4px;max-width:320px;margin:10px 0}
+  .sb-team input{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink)}
+  .sb-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:6px 12px;margin-top:12px;font-size:14px}
+  .sb-bar .btn{min-height:32px;padding:4px 10px}
+  .sb-fig{margin:0 0 12px}.sb-fig img{display:block;max-width:100%;max-height:420px;border-radius:8px;background:#000}
+  .sb-fig figcaption{font-size:12px;color:var(--mut);margin-top:4px}
+  .sb-loes{margin-top:10px}
+  .sb-schema{display:inline-block;font:700 11px/1 var(--mono);color:var(--warn);border:1px solid var(--warn);border-radius:6px;padding:4px 6px;margin-bottom:8px}
+  .sb-big{font-size:40px;font-weight:800;margin:4px 0;color:var(--acc)}
+  .sb-badge{font-weight:700;color:var(--okc)}
+  .tk-stage{background:#000}
+  .tk-stage img{max-height:440px}
+</style>
+</head>
+<body class="day">
+<main class="wrap" id="app" aria-live="polite"></main>
+<script src="spiele_core.js"></script>
+<script src="daten.js"></script>
+<script src="faelle.js"></script>
+<script src="spiel.js"></script>
+</body>
+</html>
